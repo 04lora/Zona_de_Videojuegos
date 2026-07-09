@@ -26,8 +26,62 @@
             <p>Disfruta de una experiencia <em>rápida y divertida</em>.</p>
         </section>
         <section>
-            <h2>Imagen Gamer</h2><img src='img/mando.avif' alt='Imagen de videojuegos' width='500px'>
+              <div class="carousel" aria-label="Carrusel Zona de Videojuegos">
+                    <div class="carousel-track">
+                        <div class="carousel-item">
+                            <img src="img/images (9).jpg" alt="Innovación videojuegos" loading="eager" decoding="async">
+                            <div class="carousel-caption">
+                                <p class="eyebrow">Innovación</p>
+                                <h3>Disfruta de nuestros instalaciones</h3>
+                                <p>Transformamos ideas en experiencias digitales modernas y seguras.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/imagen(7).jpg" alt="Soporte técnico" loading="eager" decoding="async">
+                            <div class="carousel-caption">
+                                <p class="eyebrow">Soporte</p>
+                                <h3>Atención 24/7</h3>
+                                <p>Cuidamos tu infraestructura con monitoreo constante y respuestas rápidas.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/imagen10.jpg" alt="Seguridad digital" loading="eager" decoding="async">
+                            <div class="carousel-caption">
+                                <p class="eyebrow">Seguridad</p>
+                                <h3>Protección garantizada</h3>
+                                <p>Aplicamos las mejores prácticas para mantener tus datos siempre protegidos.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/images (8).jpg" alt="Rendimiento óptimo" loading="eager" decoding="async">
+                            <div class="carousel-caption">
+                                <p class="eyebrow">Rendimiento</p>
+                                <h3>Velocidad y estabilidad</h3>
+                                <p>Optimización profesional para que tu operación funcione sin interrupciones.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-prev" aria-label="Anterior">‹</button>
+                    <button class="carousel-next" aria-label="Siguiente">›</button>
+                    <div class="carousel-dots">
+                        <button class="carousel-dot" aria-label="Ir al slide 1"></button>
+                        <button class="carousel-dot" aria-label="Ir al slide 2"></button>
+                        <button class="carousel-dot" aria-label="Ir al slide 3"></button>
+                        <button class="carousel-dot" aria-label="Ir al slide 4"></button>
+                    </div>
         </section>
+        <script>
+  const track = document.querySelector('.carousel-track');
+  const items = document.querySelectorAll('.carousel-item');
+  let index = 0;
+
+  function moverCarrusel() {
+    index = (index + 1) % items.length;
+    track.style.transform = `translateX(-${index * 100}%)`;
+  }
+
+  setInterval(moverCarrusel, 3000);
+</script>
     </main>
     <footer>
         <p>© 2026 Zona de videojuegos</p>
